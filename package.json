@@ -222,7 +222,7 @@
     "@opentelemetry/exporter-logs-otlp-http": "^0.300.0",
     "@opentelemetry/resources": "^2.8.0",
     "@opentelemetry/sdk-logs": "^0.219.0",
-    "@sentry/nextjs": "^10.78.0",
+    "@sentry/nextjs": "^11.21.0",
     "@supabase/supabase-js": "^2.118.0",
     "@tabler/icons-react": "^3.50.0",
     "@typescript-eslint/eslint-plugin": "^8.72.1",
